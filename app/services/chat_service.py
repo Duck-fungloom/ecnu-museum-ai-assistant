@@ -78,7 +78,7 @@ class ChatService:
             else:
                 # 调用实际API
                 response = self.client.chat.completions.create(
-                    model="ecnu-plus",
+                    model="deepseek-v4-flash",
                     messages=[
                         {"role": "system", "content": self._system_prompt},
                         {"role": "user", "content": prompt}
@@ -163,7 +163,7 @@ class ChatService:
             else:
                 # 调用实际API流式输出
                 stream = self.client.chat.completions.create(
-                    model="ecnu-plus",
+                    model="deepseek-v4-flash",
                     messages=[
                         {"role": "system", "content": self._system_prompt},
                         {"role": "user", "content": prompt}
@@ -272,7 +272,7 @@ class ChatService:
                 prompt = """请识别这张图片中的物品，并描述它是什么。如果是文物，请提供详细信息，包括名称、年代、类别等。如果识别到文物，请在回答末尾添加 [ID:文物ID] 标签。"""
 
                 response = self.client.chat.completions.create(
-                    model="ecnu-plus",
+                    model="deepseek-v4-flash",
                     messages=[
                         {"role": "system", "content": self._system_prompt},
                         {"role": "user", "content": [

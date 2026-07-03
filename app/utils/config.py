@@ -11,10 +11,9 @@ class Config:
     # ChromaDB配置
     CHROMA_DB_PATH = "./chromadb"
     
-    # chatECNU API配置
-    # 注意：实际使用时需要配置正确的API地址
-    CHAT_ECNU_BASE_URL = "https://chat.ecnu.edu.cn/open/api/v1"
-    CHAT_ECNU_API_KEY = "sk-e61bcaab500d47dbb5bd66b905964d57"
+    # DeepSeek API配置
+    CHAT_ECNU_BASE_URL = "https://api.deepseek.com"
+    CHAT_ECNU_API_KEY = "sk-c4b209843ce44eeebb4d3b4f1ee99e8f"
     
     # 应用配置
     APP_NAME = "华东师大博物馆AI智能导览系统"
